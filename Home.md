@@ -29,6 +29,6 @@ Part 3 : A Mongodb binary compiled for Bullseye (Debian 11) on ARM64-bit/AARCH64
 
          This can be downloaded from my Google Drive account.
 
-         Just copy/paste the link in the included text-file to your browser.
+         Just copy/paste the link in the text-file included in this repository to your browser and confirm.
 
          Feel free to open an issue here in case issues to access the download should arise.
