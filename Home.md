@@ -29,5 +29,5 @@ The **status** command is not supported by this systemd script but can be run as
 Part 3 : A **mongod** binary compiled for Bullseye (Debian 11) on ARM64-bit/AARCH64
 
 >          This can be downloaded from my Google Drive account
->          Just copy/paste the link in the **mongodb-4.4.15-bindir-share-url.txt** text-file included in this repository to your browser and confirm
+>          Just copy/paste the link in the mongodb-4.4.15-bindir-share-url.txt text-file included in this repository to your browser and confirm
 >          Feel free to open an issue here in case issues to access the download should arise
