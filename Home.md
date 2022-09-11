@@ -23,12 +23,11 @@ Part 2 : Systemd service file **tpeap.service**
 > _sudo rm /etc/init.d/tpeap_
 
 Then manage with _systemctl [start|stop] tpeap_ as usual.
+
 The **status** command is not supported by systemd script but can be run as before using : _/usr/bin/tpeap status_
 
 Part 3 : A Mongodb binary compiled for Bullseye (Debian 11) on ARM64-bit/AARCH64
 
->          This can be downloaded from my Google Drive account.
-
->          Just copy/paste the link in the **mongodb-4.4.15-bindir-share-url.txt** text-file included in this repository to your browser and confirm.
-
->          Feel free to open an issue here in case issues to access the download should arise.
+>          This can be downloaded from my Google Drive account
+>          Just copy/paste the link in the **mongodb-4.4.15-bindir-share-url.txt** text-file included in this repository to your browser and confirm
+>          Feel free to open an issue here in case issues to access the download should arise
