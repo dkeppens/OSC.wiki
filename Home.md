@@ -7,14 +7,19 @@ _git clone https://github.com/dkeppens/OSC.git_
 Part 1 : Updated **control.sh** script (_TPEAP_ must be priorly installed)
 
 `sudo mv OSC/control.sh /opt/tplink/EAPController/bin/control.sh`
+
 `sudo chown **user**:**user** /opt/tplink/EAPController/bin/control.sh`               (Where **user** is the account you use to run TPEAP)
+
 `sudo chmod 744 /opt/tplink/EAPController/bin/control.sh`
+
 `sudo ln -fs /opt/tplink/EAPController/bin/control.sh /usr/bin/tpeap`
 
 Part 2 : Systemd service file **tpeap.service**
 
 `sudo mv OSC/tpeap.service /etc/systemd/system/`
+
 `sudo systemctl daemon-reload`
+
 `sudo rm /etc/init.d/tpeap`
 
 Then manage with `_systemctl [start|stop] tpeap_` as usual.
