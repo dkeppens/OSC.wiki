@@ -8,7 +8,7 @@ Part 1 : Updated **control.sh** script (_TPEAP_ must be priorly installed)
 
 _sudo mv OSC/control.sh /opt/tplink/EAPController/bin/control.sh_
 
-_sudo chown ''user:user'' /opt/tplink/EAPController/bin/control.sh_               (Where **user** is the account you use to run TPEAP)
+_sudo chown **user**:**user** /opt/tplink/EAPController/bin/control.sh_               (Where **user** is the account you use to run TPEAP)
 
 _sudo chmod 744 /opt/tplink/EAPController/bin/control.sh_
 
