@@ -16,11 +16,13 @@ Part 1 : Updated **control.sh** script (_TPEAP_ must be priorly installed)
 
 Part 2 : Systemd service file **tpeap.service**
 
+`sudo /usr/bin/tpeap stop`                                                    (To ensure stop of TPEAP running outside of systemd)
+
 `sudo mv OSC/tpeap.service /etc/systemd/system/`
 
-`sudo systemctl daemon-reload`
-
 `sudo rm /etc/init.d/tpeap`
+
+`sudo systemctl daemon-reload`
 
 Then manage with `sudo systemctl [start|stop] tpeap` as usual.
 
