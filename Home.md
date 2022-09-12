@@ -24,9 +24,7 @@ Part 2 : Systemd service file **tpeap.service**
 
 `sudo systemctl daemon-reload`
 
-Then manage with `sudo systemctl [start|stop] tpeap` as usual.
-
-The **status** command is not supported by this systemd script but can be run as before using : `/usr/bin/tpeap status`
+Then manage with `sudo systemctl [start|stop|status] tpeap` as usual.
 
 Part 3 : A **mongod** binary compiled for Bullseye (Debian 11) on ARM64-bit/AARCH64
 
